@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:11:56+00:00",
+  "generated_at": "2026-12-18T17:07:50+00:00",
   "currency": "ARS",
   "components": [
     {
@@ -12,28 +12,28 @@
           "source": "compragamer",
           "store": "CompraGamer",
           "name": "Procesador AMD Ryzen 7 5700 4.6GHz Turbo AM4 + Wraith Stealth Cooler",
-          "price_ars": 248761.0,
+          "price_ars": 249533.0,
           "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_5700_4_6GHz_Turbo_AM4_Wraith_Stealth_Cooler_15474",
           "score": 124,
           "matched_by": "id exacto",
           "available": true,
           "stock": 10,
-          "list_price_ars": 276401.0,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "list_price_ars": 277259.0,
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Procesador AMD Ryzen 7 5700 4.6GHz Turbo AM4 + Wraith Stealth Cooler",
           "source": "hardgamers",
           "store": "Amonpul Team",
           "name": "PROCESADOR AMD RYZEN 7 5700 4.6GHZ TURBO + WRAITH STEALTH COOLER",
-          "price_ars": 276311.0,
+          "price_ars": 277151.0,
           "url": "https://www.hardgamers.com.ar/product/amonpulTeam:k3m68b",
           "score": 24,
           "matched_by": "terminos",
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Procesador AMD Ryzen 7 5700 4.6GHz Turbo AM4 + Wraith Stealth Cooler",
@@ -47,7 +47,7 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Procesador AMD Ryzen 7 5700 4.6GHz Turbo AM4 + Wraith Stealth Cooler",
@@ -61,49 +61,49 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Procesador AMD Ryzen 7 5700 4.6GHz Turbo AM4 + Wraith Stealth Cooler",
           "source": "compragamer",
           "store": "CompraGamer",
           "name": "Procesador AMD Ryzen 7 5700GE 4.6GHz Turbo AM4 + Wraith Stealth Cooler OEM",
-          "price_ars": 356450.0,
+          "price_ars": 357550.0,
           "url": "https://compragamer.com/producto/Procesador_AMD_Ryzen_7_5700GE_4_6GHz_Turbo_AM4_Wraith_Stealth_Cooler_OEM_21413",
           "score": 24,
           "matched_by": "terminos",
           "available": true,
           "stock": 10,
-          "list_price_ars": 396056.0,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "list_price_ars": 397278.0,
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Procesador AMD Ryzen 7 5700 4.6GHz Turbo AM4 + Wraith Stealth Cooler",
           "source": "compragamer",
           "store": "CompraGamer",
           "name": "Kit Mother ASUS PRIME B550M-K + Procesador AMD Ryzen 7 5700 4.6GHz Turbo AM4 + Wraith Stealth Cooler",
-          "price_ars": 378051.0,
+          "price_ars": 379223.0,
           "url": "https://compragamer.com/producto/Kit_Mother_ASUS_PRIME_B550M_K_Procesador_AMD_Ryzen_7_5700_4_6GHz_Turbo_AM4_Wraith_Stealth_Cooler_19402",
           "score": 24,
           "matched_by": "terminos",
           "available": true,
           "stock": 10,
-          "list_price_ars": 420057.0,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "list_price_ars": 421359.0,
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Procesador AMD Ryzen 7 5700 4.6GHz Turbo AM4 + Wraith Stealth Cooler",
           "source": "compragamer",
           "store": "CompraGamer",
           "name": "Kit Mother ASUS TUF B550M-PLUS WiFi II + Procesador AMD Ryzen 7 5700 4.6GHz Turbo AM4 + Wraith Stealth Cooler",
-          "price_ars": 523120.0,
+          "price_ars": 524691.0,
           "url": "https://compragamer.com/producto/Kit_Mother_ASUS_TUF_B550M_PLUS_WiFi_II_Procesador_AMD_Ryzen_7_5700_4_6GHz_Turbo_AM4_Wraith_Stealth_Cooler_19223",
           "score": 24,
           "matched_by": "terminos",
           "available": true,
           "stock": 10,
-          "list_price_ars": 581244.0,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "list_price_ars": 582990.0,
+          "collected_at": "2026-12-18T17:07:38+00:00"
         }
       ]
     },
@@ -117,14 +117,14 @@
           "source": "compragamer",
           "store": "CompraGamer",
           "name": "Mother Asrock B550M-HDV DDR4 AM4",
-          "price_ars": 123853.0,
+          "price_ars": 124249.0,
           "url": "https://compragamer.com/producto/Mother_Asrock_B550M_HDV_DDR4_AM4_10535",
           "score": 18,
           "matched_by": "terminos",
           "available": true,
           "stock": 10,
-          "list_price_ars": 137614.0,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "list_price_ars": 138054.0,
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Mother AsRock B550M WiFi AM4",
@@ -138,35 +138,35 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Mother AsRock B550M WiFi AM4",
           "source": "hardgamers",
           "store": "Katech",
           "name": "MOTHER ASROCK B550M-HDV AM4",
-          "price_ars": 152340.0,
+          "price_ars": 152800.0,
           "url": "https://www.hardgamers.com.ar/product/katech:6ttwlm",
           "score": 18,
           "matched_by": "terminos",
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Mother AsRock B550M WiFi AM4",
           "source": "compragamer",
           "store": "CompraGamer",
           "name": "Mother Asrock B550M Phantom Gaming 4 AM4",
-          "price_ars": 152522.0,
+          "price_ars": 152998.0,
           "url": "https://compragamer.com/producto/Mother_Asrock_B550M_Phantom_Gaming_4_AM4_12178",
           "score": 18,
           "matched_by": "terminos",
           "available": true,
-          "stock": 10,
-          "list_price_ars": 169469.0,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "stock": 7,
+          "list_price_ars": 169998.0,
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Mother AsRock B550M WiFi AM4",
@@ -180,7 +180,7 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Mother AsRock B550M WiFi AM4",
@@ -194,7 +194,7 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Mother AsRock B550M WiFi AM4",
@@ -208,7 +208,7 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Mother AsRock B550M WiFi AM4",
@@ -222,7 +222,7 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "collected_at": "2026-12-18T17:07:38+00:00"
         }
       ]
     },
@@ -236,28 +236,28 @@
           "source": "compragamer",
           "store": "CompraGamer",
           "name": "Memoria Team DDR4 8GB 3200MHz T-Force Vulcan Grey CL16",
-          "price_ars": 119250.0,
+          "price_ars": 119650.0,
           "url": "https://compragamer.com/producto/Memoria_Team_DDR4_8GB_3200MHz_T_Force_Vulcan_Grey_CL16_21382",
           "score": 24,
           "matched_by": "terminos",
           "available": true,
           "stock": 10,
-          "list_price_ars": 132500.0,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "list_price_ars": 132944.0,
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Memoria Team DDR4 8GB 3200MHz Elite Plus CL22",
           "source": "compragamer",
           "store": "CompraGamer",
           "name": "Memoria Team DDR4 8GB 3200Mhz Vulcan ASUS TUF Alliance CL16",
-          "price_ars": 126750.0,
+          "price_ars": 127150.0,
           "url": "https://compragamer.com/producto/Memoria_Team_DDR4_8GB_3200Mhz_Vulcan_ASUS_TUF_Alliance_CL16_7523",
           "score": 24,
           "matched_by": "terminos",
           "available": true,
           "stock": 10,
-          "list_price_ars": 140833.0,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "list_price_ars": 141278.0,
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Memoria Team DDR4 8GB 3200MHz Elite Plus CL22",
@@ -271,7 +271,7 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Memoria Team DDR4 8GB 3200MHz Elite Plus CL22",
@@ -285,63 +285,63 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Memoria Team DDR4 8GB 3200MHz Elite Plus CL22",
           "source": "hardgamers",
           "store": "SCP Hardstore",
           "name": "MEMORIA RAM DDR4 TEAM GROUP 8GB 3200MHZ ELITE",
-          "price_ars": 138990.0,
+          "price_ars": 139490.0,
           "url": "https://www.hardgamers.com.ar/product/scpHardStore:MEM633",
           "score": 25,
           "matched_by": "terminos",
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Memoria Team DDR4 8GB 3200MHz Elite Plus CL22",
           "source": "hardgamers",
           "store": "BracaTech",
           "name": "MEMORIA RAM UDIMM TEAM GROUP ELITE 8GB DDR4 3200MHZ CL22 1.2V",
-          "price_ars": 139769.0,
+          "price_ars": 140194.0,
           "url": "https://www.hardgamers.com.ar/product/bracatech:pzhmfk",
           "score": 25,
           "matched_by": "terminos",
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Memoria Team DDR4 8GB 3200MHz Elite Plus CL22",
           "source": "hardgamers",
           "store": "Crosshair Gaming",
           "name": "MEMORIA RAM UDIMM TEAM GROUP ELITE 8GB DDR4 3200MHZ CL22 1.2V",
-          "price_ars": 139770.0,
+          "price_ars": 140194.0,
           "url": "https://www.hardgamers.com.ar/product/crosshairGaming:tqtbr1",
           "score": 25,
           "matched_by": "terminos",
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Memoria Team DDR4 8GB 3200MHz Elite Plus CL22",
           "source": "hardgamers",
           "store": "Enjoy Computer",
           "name": "MEMORIA 8GB DDR4 3200MHZ TEAM GROUP ELITE CL22 1.2V TED48G3200C2201",
-          "price_ars": 140020.0,
+          "price_ars": 140450.0,
           "url": "https://www.hardgamers.com.ar/product/enjoyComputer:wc-38663",
           "score": 25,
           "matched_by": "terminos",
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "collected_at": "2026-12-18T17:07:38+00:00"
         }
       ]
     },
@@ -355,28 +355,28 @@
           "source": "compragamer",
           "store": "CompraGamer",
           "name": "Placa de Video Gigabyte GeForce RTX 5050 8GB Windforce OC",
-          "price_ars": 726800.0,
+          "price_ars": 729000.0,
           "url": "https://compragamer.com/producto/Placa_de_Video_Gigabyte_GeForce_RTX_5050_8GB_Windforce_OC_21096",
           "score": 27,
           "matched_by": "terminos",
           "available": true,
           "stock": 10,
-          "list_price_ars": 807556.0,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "list_price_ars": 810000.0,
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Placa de Video Gigabyte GeForce RTX 5050 8GB Windforce OC",
           "source": "compragamer",
           "store": "CompraGamer",
           "name": "Placa de Video Gigabyte GeForce RTX 5050 8GB GAMING OC",
-          "price_ars": 790400.0,
+          "price_ars": 792800.0,
           "url": "https://compragamer.com/producto/Placa_de_Video_Gigabyte_GeForce_RTX_5050_8GB_GAMING_OC_21438",
           "score": 26,
           "matched_by": "terminos",
           "available": true,
           "stock": 5,
-          "list_price_ars": 878222.0,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "list_price_ars": 880889.0,
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Placa de Video Gigabyte GeForce RTX 5050 8GB Windforce OC",
@@ -390,7 +390,7 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "collected_at": "2026-12-18T17:07:38+00:00"
         }
       ]
     },
@@ -399,20 +399,6 @@
       "target_price_ars": 290000,
       "quantity": 1,
       "offers": [
-        {
-          "component": "Disco Sólido SSD M.2 Kingston 1TB NV3 6000MB/s NVMe PCI-E Gen4 x4",
-          "source": "compragamer",
-          "store": "CompraGamer",
-          "name": "Disco Sólido SSD M.2 Kingston 1TB NV3 6000MB/s NVMe PCI-E Gen4 x4",
-          "price_ars": 279500.0,
-          "url": "https://compragamer.com/producto/Disco_Solido_SSD_M_2_Kingston_1TB_NV3_6000MB_s_NVMe_PCI_E_Gen4_x4_16872",
-          "score": 118,
-          "matched_by": "id exacto",
-          "available": true,
-          "stock": 10,
-          "list_price_ars": 310556.0,
-          "collected_at": "2026-12-18T10:11:43+00:00"
-        },
         {
           "component": "Disco Sólido SSD M.2 Kingston 1TB NV3 6000MB/s NVMe PCI-E Gen4 x4",
           "source": "hardgamers",
@@ -425,7 +411,7 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Disco Sólido SSD M.2 Kingston 1TB NV3 6000MB/s NVMe PCI-E Gen4 x4",
@@ -439,7 +425,21 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "collected_at": "2026-12-18T17:07:38+00:00"
+        },
+        {
+          "component": "Disco Sólido SSD M.2 Kingston 1TB NV3 6000MB/s NVMe PCI-E Gen4 x4",
+          "source": "compragamer",
+          "store": "CompraGamer",
+          "name": "Disco Sólido SSD M.2 Kingston 1TB NV3 6000MB/s NVMe PCI-E Gen4 x4",
+          "price_ars": 280350.0,
+          "url": "https://compragamer.com/producto/Disco_Solido_SSD_M_2_Kingston_1TB_NV3_6000MB_s_NVMe_PCI_E_Gen4_x4_16872",
+          "score": 118,
+          "matched_by": "id exacto",
+          "available": true,
+          "stock": 10,
+          "list_price_ars": 311500.0,
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Disco Sólido SSD M.2 Kingston 1TB NV3 6000MB/s NVMe PCI-E Gen4 x4",
@@ -453,21 +453,21 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Disco Sólido SSD M.2 Kingston 1TB NV3 6000MB/s NVMe PCI-E Gen4 x4",
           "source": "hardgamers",
           "store": "Amonpul Team",
           "name": "SSD M.2 NVME 1TB KINGSTON NV3 GEN4 6000MB/S SNV3S/1000G",
-          "price_ars": 286462.0,
+          "price_ars": 287333.0,
           "url": "https://www.hardgamers.com.ar/product/amonpulTeam:fwwadb",
           "score": 18,
           "matched_by": "terminos",
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Disco Sólido SSD M.2 Kingston 1TB NV3 6000MB/s NVMe PCI-E Gen4 x4",
@@ -481,35 +481,35 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Disco Sólido SSD M.2 Kingston 1TB NV3 6000MB/s NVMe PCI-E Gen4 x4",
           "source": "hardgamers",
           "store": "SCP Hardstore",
           "name": "DISCO SSD M.2 KINGSTON 1TB NV3 SNV3S NVME GEN4",
-          "price_ars": 288990.0,
+          "price_ars": 289990.0,
           "url": "https://www.hardgamers.com.ar/product/scpHardStore:SM242",
           "score": 17,
           "matched_by": "terminos",
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "collected_at": "2026-12-18T17:07:38+00:00"
         },
         {
           "component": "Disco Sólido SSD M.2 Kingston 1TB NV3 6000MB/s NVMe PCI-E Gen4 x4",
           "source": "hardgamers",
-          "store": "Enjoy Computer",
-          "name": "DISCO SOLIDO 1TB KINGSTON SNV3S NV3 2280 M.2 NVME SSD GEN4 6000MB/S SNV3S/1000G",
-          "price_ars": 295640.0,
-          "url": "https://www.hardgamers.com.ar/product/enjoyComputer:wc-31674",
+          "store": "ArmyTech",
+          "name": "DISCO SOLIDO SSD M.2 KINGSTON 1TB NV3 6000MB/S G4",
+          "price_ars": 295768.0,
+          "url": "https://www.hardgamers.com.ar/product/armyTech:539846107",
           "score": 18,
           "matched_by": "terminos",
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-18T10:11:43+00:00"
+          "collected_at": "2026-12-18T17:07:38+00:00"
         }
       ]
     }
