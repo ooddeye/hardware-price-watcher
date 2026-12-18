@@ -1,6 +1,6 @@
 # Reporte de precios de hardware
 
-Generado: 2026-12-17 20:16:20 -03
+Generado: 2026-12-18 00:17:14 -03
 
 ## Procesador AMD Ryzen 7 5700 4.6GHz Turbo AM4 + Wraith Stealth Cooler
 
@@ -29,7 +29,7 @@ Mejor precio: **$ 123.853** en **CompraGamer** (OK, dentro del objetivo).
 | $ 123.853 | $ 137.614 | CompraGamer | compragamer | Mother Asrock B550M-HDV DDR4 AM4 | 10 | [ver](https://compragamer.com/producto/Mother_Asrock_B550M_HDV_DDR4_AM4_10535) |
 | $ 124.999 | - | Noxie Store | hardgamers | MOTHER ASROCK B550M-HDV AM4 DDR4 | - | [ver](https://www.hardgamers.com.ar/product/noxie:bdrkkx) |
 | $ 152.340 | - | Katech | hardgamers | MOTHER ASROCK B550M-HDV AM4 | - | [ver](https://www.hardgamers.com.ar/product/katech:6ttwlm) |
-| $ 152.522 | $ 169.469 | CompraGamer | compragamer | Mother Asrock B550M Phantom Gaming 4 AM4 | 10 | [ver](https://compragamer.com/producto/Mother_Asrock_B550M_Phantom_Gaming_4_AM4_12178) |
+| $ 152.522 | $ 169.469 | CompraGamer | compragamer | Mother Asrock B550M Phantom Gaming 4 AM4 | 8 | [ver](https://compragamer.com/producto/Mother_Asrock_B550M_Phantom_Gaming_4_AM4_12178) |
 | $ 169.751 | - | BLACK | hardgamers | MOTHER ASROCK (AM4) B550M-HDV DDR4 | - | [ver](https://www.hardgamers.com.ar/product/black:224029) |
 | $ 169.999 | - | Venex | hardgamers | MOTHERBOARD ASROCK B550M PHANTOM GAMING 4 AM4 DDR4 | - | [ver](https://www.hardgamers.com.ar/product/venex:835o5z) |
 | $ 173.534 | - | Noxie Store | hardgamers | MOTHER ASROCK B550M PHANTOM GAMING 4 AM4 DDR4 | - | [ver](https://www.hardgamers.com.ar/product/noxie:as4vlj) |
