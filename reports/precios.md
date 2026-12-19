@@ -1,6 +1,6 @@
 # Reporte de precios de hardware
 
-Generado: 2026-12-19 13:16:42 -03
+Generado: 2026-12-19 19:39:53 -03
 
 ## Procesador AMD Ryzen 7 5700 4.6GHz Turbo AM4 + Wraith Stealth Cooler
 
@@ -32,6 +32,7 @@ Mejor precio: **$ 124.249** en **CompraGamer** (OK, dentro del objetivo).
 | $ 169.999 | - | Venex | hardgamers | MOTHERBOARD ASROCK B550M PHANTOM GAMING 4 AM4 DDR4 | - | [ver](https://www.hardgamers.com.ar/product/venex:835o5z) |
 | $ 170.294 | - | BLACK | hardgamers | MOTHER ASROCK (AM4) B550M-HDV DDR4 | - | [ver](https://www.hardgamers.com.ar/product/black:224029) |
 | $ 173.534 | - | Noxie Store | hardgamers | MOTHER ASROCK B550M PHANTOM GAMING 4 AM4 DDR4 | - | [ver](https://www.hardgamers.com.ar/product/noxie:as4vlj) |
+| $ 185.495 | - | BLACK | hardgamers | MOTHER ASROCK (AM4) AMD B550M-HDV | - | [ver](https://www.hardgamers.com.ar/product/black:231610) |
 
 ## Memoria Team DDR4 8GB 3200MHz Elite Plus CL22
 
