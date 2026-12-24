@@ -1,6 +1,6 @@
 # Reporte de precios de hardware
 
-Generado: 2026-12-23 17:58:52 -03
+Generado: 2026-12-24 01:12:24 -03
 
 ## Procesador AMD Ryzen 7 5700 4.6GHz Turbo AM4 + Wraith Stealth Cooler
 
