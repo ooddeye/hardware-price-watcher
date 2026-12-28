@@ -1,6 +1,6 @@
 # Reporte de precios de hardware
 
-Generado: 2026-12-27 20:23:47 -03
+Generado: 2026-12-28 00:57:16 -03
 
 ## Procesador AMD Ryzen 7 5700 4.6GHz Turbo AM4 + Wraith Stealth Cooler
 
@@ -22,6 +22,7 @@ Mejor precio: **$ 141.800** en **CompraGamer** (OK, dentro del objetivo).
 | Precio | Lista | Tienda | Fuente | Producto | Stock | Link |
 |---:|---:|---|---|---|---:|---|
 | $ 141.800 | $ 157.556 | CompraGamer | compragamer | Mother Asrock B550M-HDV DDR4 AM4 | 10 | [ver](https://compragamer.com/producto/Mother_Asrock_B550M_HDV_DDR4_AM4_10535) |
+| $ 144.490 | - | SCP Hardstore | hardgamers | MOTHER ASROCK B550M-P - AM4 | - | [ver](https://www.hardgamers.com.ar/product/scpHardStore:MOT1057) |
 | $ 152.800 | - | Katech | hardgamers | MOTHER ASROCK B550M-HDV AM4 | - | [ver](https://www.hardgamers.com.ar/product/katech:6ttwlm) |
 | $ 169.999 | - | Venex | hardgamers | MOTHERBOARD ASROCK B550M PHANTOM GAMING 4 AM4 DDR4 | - | [ver](https://www.hardgamers.com.ar/product/venex:835o5z) |
 | $ 173.534 | - | Noxie Store | hardgamers | MOTHER ASROCK B550M PHANTOM GAMING 4 AM4 DDR4 | - | [ver](https://www.hardgamers.com.ar/product/noxie:as4vlj) |
@@ -53,7 +54,7 @@ Mejor precio: **$ 731.200** en **CompraGamer** ($ 91.200 sobre el objetivo).
 
 | Precio | Lista | Tienda | Fuente | Producto | Stock | Link |
 |---:|---:|---|---|---|---:|---|
-| $ 731.200 | $ 812.444 | CompraGamer | compragamer | Placa de Video Gigabyte GeForce RTX 5050 8GB Windforce OC | 4 | [ver](https://compragamer.com/producto/Placa_de_Video_Gigabyte_GeForce_RTX_5050_8GB_Windforce_OC_21096) |
+| $ 731.200 | $ 812.444 | CompraGamer | compragamer | Placa de Video Gigabyte GeForce RTX 5050 8GB Windforce OC | 3 | [ver](https://compragamer.com/producto/Placa_de_Video_Gigabyte_GeForce_RTX_5050_8GB_Windforce_OC_21096) |
 | $ 849.990 | - | Gezatek | hardgamers | PLACA DE VIDEO GIGABYTE NVIDIA GEFORCE RTX 5050 WINDFORCE OC 8GB GDDR6 | - | [ver](https://www.hardgamers.com.ar/product/gezatek:v0mgzp) |
 
 ## Disco Sólido SSD M.2 Kingston 1TB NV3 6000MB/s NVMe PCI-E Gen4 x4
