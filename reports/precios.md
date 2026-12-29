@@ -1,18 +1,20 @@
 # Reporte de precios de hardware
 
-Generado: 2026-12-29 08:51:25 -03
+Generado: 2026-12-29 16:25:13 -03
 
 ## Procesador AMD Ryzen 7 5700 4.6GHz Turbo AM4 + Wraith Stealth Cooler
 
 Precio objetivo unitario: $ 250.000
 
-Mejor precio: **$ 358.650** en **CompraGamer** ($ 108.650 sobre el objetivo).
+Mejor precio: **$ 259.250** en **CompraGamer** ($ 9.250 sobre el objetivo).
 
 | Precio | Lista | Tienda | Fuente | Producto | Stock | Link |
 |---:|---:|---|---|---|---:|---|
+| $ 259.250 | $ 288.056 | CompraGamer | compragamer | Procesador AMD Ryzen 7 5700 4.6GHz Turbo AM4 + Wraith Stealth Cooler | 1 | [ver](https://compragamer.com/producto/Procesador_AMD_Ryzen_7_5700_4_6GHz_Turbo_AM4_Wraith_Stealth_Cooler_15474) |
+| $ 355.325 | - | BLACK | hardgamers | PROCESADOR AMD RYZEN 7 5700 4.6GHZ TURBO AM4 + WRAITH STEALTH COOLER | - | [ver](https://www.hardgamers.com.ar/product/black:197365) |
 | $ 358.650 | $ 398.500 | CompraGamer | compragamer | Procesador AMD Ryzen 7 5700GE 4.6GHz Turbo AM4 + Wraith Stealth Cooler OEM | 10 | [ver](https://compragamer.com/producto/Procesador_AMD_Ryzen_7_5700GE_4_6GHz_Turbo_AM4_Wraith_Stealth_Cooler_OEM_21413) |
-| $ 589.675 | - | Amonpul Team | hardgamers | PROCESADOR AMD RYZEN 7 5700 4.6GHZ TURBO + WRAITH STEALTH COOLER | - | [ver](https://www.hardgamers.com.ar/product/amonpulTeam:k3m68b) |
-| $ 753.051 | - | BLACK | hardgamers | PROCESADOR AMD RYZEN 7 5700 4.6GHZ TURBO AM4 + WRAITH STEALTH COOLER | - | [ver](https://www.hardgamers.com.ar/product/black:197365) |
+| $ 380.394 | $ 422.660 | CompraGamer | compragamer | Kit Mother ASUS PRIME B550M-K + Procesador AMD Ryzen 7 5700 4.6GHz Turbo AM4 + Wraith Stealth Cooler | 1 | [ver](https://compragamer.com/producto/Kit_Mother_ASUS_PRIME_B550M_K_Procesador_AMD_Ryzen_7_5700_4_6GHz_Turbo_AM4_Wraith_Stealth_Cooler_19402) |
+| $ 523.751 | $ 581.946 | CompraGamer | compragamer | Kit Mother ASUS TUF B550M-PLUS WiFi II + Procesador AMD Ryzen 7 5700 4.6GHz Turbo AM4 + Wraith Stealth Cooler | 1 | [ver](https://compragamer.com/producto/Kit_Mother_ASUS_TUF_B550M_PLUS_WiFi_II_Procesador_AMD_Ryzen_7_5700_4_6GHz_Turbo_AM4_Wraith_Stealth_Cooler_19223) |
 
 ## Mother AsRock B550M WiFi AM4
 
@@ -26,10 +28,10 @@ Mejor precio: **$ 124.600** en **CompraGamer** (OK, dentro del objetivo).
 | $ 141.740 | - | SilverHard | hardgamers | MOTHER ASROCK B550M-P - AM4 | - | [ver](https://www.hardgamers.com.ar/product/silverHard:2xyq3s) |
 | $ 144.490 | - | SCP Hardstore | hardgamers | MOTHER ASROCK B550M-P - AM4 | - | [ver](https://www.hardgamers.com.ar/product/scpHardStore:MOT1057) |
 | $ 153.270 | - | Katech | hardgamers | MOTHER ASROCK B550M-HDV AM4 | - | [ver](https://www.hardgamers.com.ar/product/katech:6ttwlm) |
+| $ 161.550 | $ 179.500 | CompraGamer | compragamer | Mother Asrock B550M Phantom Gaming 4 AM4 | 1 | [ver](https://compragamer.com/producto/Mother_Asrock_B550M_Phantom_Gaming_4_AM4_12178) |
 | $ 169.999 | - | Venex | hardgamers | MOTHERBOARD ASROCK B550M PHANTOM GAMING 4 AM4 DDR4 | - | [ver](https://www.hardgamers.com.ar/product/venex:835o5z) |
 | $ 170.775 | - | BLACK | hardgamers | MOTHER ASROCK (AM4) B550M-HDV DDR4 | - | [ver](https://www.hardgamers.com.ar/product/black:224029) |
 | $ 173.534 | - | Noxie Store | hardgamers | MOTHER ASROCK B550M PHANTOM GAMING 4 AM4 DDR4 | - | [ver](https://www.hardgamers.com.ar/product/noxie:as4vlj) |
-| $ 185.495 | - | BLACK | hardgamers | MOTHER ASROCK (AM4) AMD B550M-HDV | - | [ver](https://www.hardgamers.com.ar/product/black:231837) |
 
 ## Memoria Team DDR4 8GB 3200MHz Elite Plus CL22
 
@@ -69,7 +71,7 @@ Mejor precio: **$ 278.500** en **Venex** (OK, dentro del objetivo).
 | $ 278.500 | - | Venex | hardgamers | DISCO SOLIDO SSD KINGSTON NV3 1TB M.2 NVME PCIE 4.0 6000MB/S | - | [ver](https://www.hardgamers.com.ar/product/venex:b40ooc) |
 | $ 279.869 | $ 310.966 | CompraGamer | compragamer | Disco Sólido SSD M.2 Kingston 1TB NV3 6000MB/s NVMe PCI-E Gen4 x4 | 10 | [ver](https://compragamer.com/producto/Disco_Solido_SSD_M_2_Kingston_1TB_NV3_6000MB_s_NVMe_PCI_E_Gen4_x4_16872) |
 | $ 285.012 | - | SilverHard | hardgamers | DISCO SSD M.2 KINGSTON 1TB NV3 SNV3S NVME GEN4 | - | [ver](https://www.hardgamers.com.ar/product/silverHard:8pjwxi) |
-| $ 288.203 | - | Amonpul Team | hardgamers | SSD M.2 NVME 1TB KINGSTON NV3 GEN4 6000MB/S SNV3S/1000G | - | [ver](https://www.hardgamers.com.ar/product/amonpulTeam:fwwadb) |
+| $ 290.916 | - | Amonpul Team | hardgamers | SSD M.2 NVME 1TB KINGSTON NV3 GEN4 6000MB/S SNV3S/1000G | - | [ver](https://www.hardgamers.com.ar/product/amonpulTeam:fwwadb) |
 | $ 290.990 | - | SCP Hardstore | hardgamers | DISCO SSD M.2 KINGSTON 1TB NV3 SNV3S NVME GEN4 | - | [ver](https://www.hardgamers.com.ar/product/scpHardStore:SM242) |
 | $ 295.534 | - | Crosshair Gaming | hardgamers | DISCO SSD KINGSTON NV3 M.2 NVME 1TB G4 | - | [ver](https://www.hardgamers.com.ar/product/crosshairGaming:wraq75) |
 | $ 295.768 | - | ArmyTech | hardgamers | DISCO SOLIDO SSD M.2 KINGSTON 1TB NV3 6000MB/S G4 | - | [ver](https://www.hardgamers.com.ar/product/armyTech:539846107) |
@@ -77,8 +79,7 @@ Mejor precio: **$ 278.500** en **Venex** (OK, dentro del objetivo).
 
 ## Avisos
 
-- CompraGamer: el ID 15474 de 'Procesador AMD Ryzen 7 5700 4.6GHz Turbo AM4 + Wraith Stealth Cooler' no existe en el catalogo (descontinuado o cambio de ID).
 - CompraGamer: el ID 14666 de 'Mother AsRock B550M WiFi AM4' no existe en el catalogo (descontinuado o cambio de ID).
-- CompraGamer: el ID 21515 de 'Memoria Team DDR4 8GB 3200MHz Elite Plus CL22' no existe en el catalogo (descontinuado o cambio de ID).
+- CompraGamer: el ID 21515 de 'Memoria Team DDR4 8GB 3200MHz Elite Plus CL22' apunta a 'Memoria Mancer DDR4 16GB 3200MHz Vant S Black CL19', que no cumple required_terms (faltan: team, 8gb). Revisar el ID en components.yml.
 - CompraGamer: el ID 14722 de 'Placa de Video Gigabyte GeForce RTX 5050 8GB Windforce OC' no existe en el catalogo (descontinuado o cambio de ID).
 
