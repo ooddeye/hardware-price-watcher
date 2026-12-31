@@ -1,6 +1,6 @@
 # Reporte de precios de hardware
 
-Generado: 2026-12-30 15:53:16 -03
+Generado: 2026-12-30 21:45:17 -03
 
 ## Procesador AMD Ryzen 7 5700 4.6GHz Turbo AM4 + Wraith Stealth Cooler
 
@@ -26,8 +26,8 @@ Mejor precio: **$ 124.600** en **CompraGamer** (OK, dentro del objetivo).
 | $ 153.270 | - | Katech | hardgamers | MOTHER ASROCK B550M-HDV AM4 | - | [ver](https://www.hardgamers.com.ar/product/katech:6ttwlm) |
 | $ 169.999 | - | Venex | hardgamers | MOTHERBOARD ASROCK B550M PHANTOM GAMING 4 AM4 DDR4 | - | [ver](https://www.hardgamers.com.ar/product/venex:835o5z) |
 | $ 170.775 | - | BLACK | hardgamers | MOTHER ASROCK (AM4) B550M-HDV DDR4 | - | [ver](https://www.hardgamers.com.ar/product/black:224029) |
+| $ 172.900 | $ 192.111 | CompraGamer | compragamer | Mother Asrock B550M Steel Legend AM4 (WhiteBox) -  OUTLET | 1 | [ver](https://compragamer.com/producto/Mother_Asrock_B550M_Steel_Legend_AM4_WhiteBox_OUTLET_22869) |
 | $ 173.534 | - | Noxie Store | hardgamers | MOTHER ASROCK B550M PHANTOM GAMING 4 AM4 DDR4 | - | [ver](https://www.hardgamers.com.ar/product/noxie:as4vlj) |
-| $ 185.495 | - | BLACK | hardgamers | MOTHER ASROCK (AM4) AMD B550M-HDV | - | [ver](https://www.hardgamers.com.ar/product/black:231837) |
 
 ## Memoria Team DDR4 8GB 3200MHz Elite Plus CL22
 
@@ -70,8 +70,8 @@ Mejor precio: **$ 278.500** en **Venex** (OK, dentro del objetivo).
 | $ 290.916 | - | Amonpul Team | hardgamers | SSD M.2 NVME 1TB KINGSTON NV3 GEN4 6000MB/S SNV3S/1000G | - | [ver](https://www.hardgamers.com.ar/product/amonpulTeam:fwwadb) |
 | $ 293.490 | - | SCP Hardstore | hardgamers | DISCO SSD M.2 KINGSTON 1TB NV3 SNV3S NVME GEN4 | - | [ver](https://www.hardgamers.com.ar/product/scpHardStore:SM242) |
 | $ 295.352 | - | Crosshair Gaming | hardgamers | DISCO SSD KINGSTON NV3 M.2 NVME 1TB G4 | - | [ver](https://www.hardgamers.com.ar/product/crosshairGaming:wraq75) |
-| $ 295.768 | - | ArmyTech | hardgamers | DISCO SOLIDO SSD M.2 KINGSTON 1TB NV3 6000MB/S G4 | - | [ver](https://www.hardgamers.com.ar/product/armyTech:539846107) |
 | $ 297.089 | - | IgnaTech | hardgamers | SSD M.2 NVME 1TB G4 KINGSTON NV3 | - | [ver](https://www.hardgamers.com.ar/product/ignatech:6151) |
+| $ 297.567 | - | Maximus Gaming Hardware | hardgamers | DISCO SOLIDO SSD 1TB KINGSTON NV3 M.2 NVME PCIE X4 4.0 (SIMILAR 960GB) | - | [ver](https://www.hardgamers.com.ar/product/maximus:item-14946) |
 
 ## Avisos
 

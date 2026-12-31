@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:53:16+00:00",
+  "generated_at": "2026-12-31T00:45:17+00:00",
   "currency": "ARS",
   "components": [
     {
@@ -19,7 +19,7 @@
           "available": true,
           "stock": 10,
           "list_price_ars": 398500.0,
-          "collected_at": "2026-12-30T18:53:04+00:00"
+          "collected_at": "2026-12-31T00:45:05+00:00"
         }
       ]
     },
@@ -40,7 +40,7 @@
           "available": true,
           "stock": 10,
           "list_price_ars": 138444.0,
-          "collected_at": "2026-12-30T18:53:04+00:00"
+          "collected_at": "2026-12-31T00:45:05+00:00"
         },
         {
           "component": "Mother AsRock B550M WiFi AM4",
@@ -54,7 +54,7 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-30T18:53:04+00:00"
+          "collected_at": "2026-12-31T00:45:05+00:00"
         },
         {
           "component": "Mother AsRock B550M WiFi AM4",
@@ -68,7 +68,7 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-30T18:53:04+00:00"
+          "collected_at": "2026-12-31T00:45:05+00:00"
         },
         {
           "component": "Mother AsRock B550M WiFi AM4",
@@ -82,7 +82,7 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-30T18:53:04+00:00"
+          "collected_at": "2026-12-31T00:45:05+00:00"
         },
         {
           "component": "Mother AsRock B550M WiFi AM4",
@@ -96,7 +96,7 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-30T18:53:04+00:00"
+          "collected_at": "2026-12-31T00:45:05+00:00"
         },
         {
           "component": "Mother AsRock B550M WiFi AM4",
@@ -110,7 +110,21 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-30T18:53:04+00:00"
+          "collected_at": "2026-12-31T00:45:05+00:00"
+        },
+        {
+          "component": "Mother AsRock B550M WiFi AM4",
+          "source": "compragamer",
+          "store": "CompraGamer",
+          "name": "Mother Asrock B550M Steel Legend AM4 (WhiteBox) -  OUTLET",
+          "price_ars": 172900.0,
+          "url": "https://compragamer.com/producto/Mother_Asrock_B550M_Steel_Legend_AM4_WhiteBox_OUTLET_22869",
+          "score": 18,
+          "matched_by": "terminos",
+          "available": true,
+          "stock": 1,
+          "list_price_ars": 192111.0,
+          "collected_at": "2026-12-31T00:45:05+00:00"
         },
         {
           "component": "Mother AsRock B550M WiFi AM4",
@@ -124,21 +138,7 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-30T18:53:04+00:00"
-        },
-        {
-          "component": "Mother AsRock B550M WiFi AM4",
-          "source": "hardgamers",
-          "store": "BLACK",
-          "name": "MOTHER ASROCK (AM4) AMD B550M-HDV",
-          "price_ars": 185495.0,
-          "url": "https://www.hardgamers.com.ar/product/black:231837",
-          "score": 18,
-          "matched_by": "terminos",
-          "available": true,
-          "stock": null,
-          "list_price_ars": null,
-          "collected_at": "2026-12-30T18:53:04+00:00"
+          "collected_at": "2026-12-31T00:45:05+00:00"
         }
       ]
     },
@@ -159,7 +159,7 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-30T18:53:04+00:00"
+          "collected_at": "2026-12-31T00:45:05+00:00"
         },
         {
           "component": "Memoria Team DDR4 8GB 3200MHz Elite Plus CL22",
@@ -173,7 +173,7 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-30T18:53:04+00:00"
+          "collected_at": "2026-12-31T00:45:05+00:00"
         },
         {
           "component": "Memoria Team DDR4 8GB 3200MHz Elite Plus CL22",
@@ -187,7 +187,7 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-30T18:53:04+00:00"
+          "collected_at": "2026-12-31T00:45:05+00:00"
         },
         {
           "component": "Memoria Team DDR4 8GB 3200MHz Elite Plus CL22",
@@ -201,7 +201,7 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-30T18:53:04+00:00"
+          "collected_at": "2026-12-31T00:45:05+00:00"
         },
         {
           "component": "Memoria Team DDR4 8GB 3200MHz Elite Plus CL22",
@@ -215,7 +215,7 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-30T18:53:04+00:00"
+          "collected_at": "2026-12-31T00:45:05+00:00"
         },
         {
           "component": "Memoria Team DDR4 8GB 3200MHz Elite Plus CL22",
@@ -229,7 +229,7 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-30T18:53:04+00:00"
+          "collected_at": "2026-12-31T00:45:05+00:00"
         },
         {
           "component": "Memoria Team DDR4 8GB 3200MHz Elite Plus CL22",
@@ -243,7 +243,7 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-30T18:53:04+00:00"
+          "collected_at": "2026-12-31T00:45:05+00:00"
         },
         {
           "component": "Memoria Team DDR4 8GB 3200MHz Elite Plus CL22",
@@ -257,7 +257,7 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-30T18:53:04+00:00"
+          "collected_at": "2026-12-31T00:45:05+00:00"
         }
       ]
     },
@@ -278,7 +278,7 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-30T18:53:04+00:00"
+          "collected_at": "2026-12-31T00:45:05+00:00"
         }
       ]
     },
@@ -299,7 +299,7 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-30T18:53:04+00:00"
+          "collected_at": "2026-12-31T00:45:05+00:00"
         },
         {
           "component": "Disco Sólido SSD M.2 Kingston 1TB NV3 6000MB/s NVMe PCI-E Gen4 x4",
@@ -313,7 +313,7 @@
           "available": true,
           "stock": 10,
           "list_price_ars": 310966.0,
-          "collected_at": "2026-12-30T18:53:04+00:00"
+          "collected_at": "2026-12-31T00:45:05+00:00"
         },
         {
           "component": "Disco Sólido SSD M.2 Kingston 1TB NV3 6000MB/s NVMe PCI-E Gen4 x4",
@@ -327,7 +327,7 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-30T18:53:04+00:00"
+          "collected_at": "2026-12-31T00:45:05+00:00"
         },
         {
           "component": "Disco Sólido SSD M.2 Kingston 1TB NV3 6000MB/s NVMe PCI-E Gen4 x4",
@@ -341,7 +341,7 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-30T18:53:04+00:00"
+          "collected_at": "2026-12-31T00:45:05+00:00"
         },
         {
           "component": "Disco Sólido SSD M.2 Kingston 1TB NV3 6000MB/s NVMe PCI-E Gen4 x4",
@@ -355,7 +355,7 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-30T18:53:04+00:00"
+          "collected_at": "2026-12-31T00:45:05+00:00"
         },
         {
           "component": "Disco Sólido SSD M.2 Kingston 1TB NV3 6000MB/s NVMe PCI-E Gen4 x4",
@@ -369,21 +369,7 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-30T18:53:04+00:00"
-        },
-        {
-          "component": "Disco Sólido SSD M.2 Kingston 1TB NV3 6000MB/s NVMe PCI-E Gen4 x4",
-          "source": "hardgamers",
-          "store": "ArmyTech",
-          "name": "DISCO SOLIDO SSD M.2 KINGSTON 1TB NV3 6000MB/S G4",
-          "price_ars": 295768.0,
-          "url": "https://www.hardgamers.com.ar/product/armyTech:539846107",
-          "score": 18,
-          "matched_by": "terminos",
-          "available": true,
-          "stock": null,
-          "list_price_ars": null,
-          "collected_at": "2026-12-30T18:53:04+00:00"
+          "collected_at": "2026-12-31T00:45:05+00:00"
         },
         {
           "component": "Disco Sólido SSD M.2 Kingston 1TB NV3 6000MB/s NVMe PCI-E Gen4 x4",
@@ -397,7 +383,21 @@
           "available": true,
           "stock": null,
           "list_price_ars": null,
-          "collected_at": "2026-12-30T18:53:04+00:00"
+          "collected_at": "2026-12-31T00:45:05+00:00"
+        },
+        {
+          "component": "Disco Sólido SSD M.2 Kingston 1TB NV3 6000MB/s NVMe PCI-E Gen4 x4",
+          "source": "hardgamers",
+          "store": "Maximus Gaming Hardware",
+          "name": "DISCO SOLIDO SSD 1TB KINGSTON NV3 M.2 NVME PCIE X4 4.0 (SIMILAR 960GB)",
+          "price_ars": 297567.0,
+          "url": "https://www.hardgamers.com.ar/product/maximus:item-14946",
+          "score": 17,
+          "matched_by": "terminos",
+          "available": true,
+          "stock": null,
+          "list_price_ars": null,
+          "collected_at": "2026-12-31T00:45:05+00:00"
         }
       ]
     }
